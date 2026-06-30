@@ -1,0 +1,160 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+body{
+  min-height:100vh;
+  background:white;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.login-container{
+  width:100%;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.login-card{
+  width:420px;
+  background:white;
+  padding:40px;
+  border-radius:30px;
+  text-align:center;
+
+  border:3px solid #48CAE4;
+
+  box-shadow:
+  0 0 15px rgba(72,202,228,0.5),
+  0 0 30px rgba(72,202,228,0.3),
+  0 15px 40px rgba(0,0,0,0.12);
+
+  transition:0.4s;
+}
+
+.login-card:hover{
+  transform:translateY(-8px);
+
+  box-shadow:
+  0 0 20px rgba(72,202,228,0.7),
+  0 0 40px rgba(72,202,228,0.45),
+  0 20px 50px rgba(0,0,0,0.18);
+}
+.logo-circle{
+  width:95px;
+  height:95px;
+  border-radius:50%;
+  overflow:hidden;
+  border:4px solid #48CAE4;
+  margin:0 auto 10px;
+  box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+.logo-circle img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+
+.login-card h2{
+  font-family:'Pacifico', cursive;
+  color:#023047;
+  font-size:28px;
+  margin-bottom:12px;
+}
+
+.login-card h1{
+  font-family:'Montserrat', sans-serif;
+  color:#05051d;
+  font-size:42px;
+  margin-bottom:25px;
+  text-shadow:0 4px 10px rgba(0,0,0,0.15);
+}
+.input-box{
+  text-align:left;
+  margin-bottom:18px;
+}
+
+.input-box label{
+  display:block;
+  margin-bottom:8px;
+  color:#023047;
+  font-weight:bold;
+}
+
+.input-box input{
+  width:100%;
+  padding:14px 18px;
+  border:2px solid #48CAE4;
+  border-radius:30px;
+  outline:none;
+  font-size:15px;
+  text-align:center;
+  box-shadow:0 5px 15px rgba(0,0,0,0.08);
+  transition:0.4s;
+}
+
+.input-box input:focus{
+  transform:scale(1.05);
+  box-shadow:0 8px 25px rgba(72,202,228,0.45);
+  border-color:#023047;
+}
+
+.forgot{
+  display:block;
+  text-align:center;
+  text-decoration:none;
+  color:#023047;
+  font-size:14px;
+  margin-bottom:22px;
+  transition:0.3s;
+}
+
+.forgot:hover{
+  color:#48CAE4;
+  letter-spacing:1px;
+}
+
+button{
+  width:100%;
+  padding:15px;
+  border:none;
+  border-radius:30px;
+  background:#48CAE4;
+  color:white;
+  font-size:17px;
+  font-weight:bold;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+button:hover{
+  background:#023047;
+  transform:translateY(-3px);
+}
+
+.signup-text{
+  margin-top:22px;
+  color:#444;
+}
+
+.signup-text a{
+  color:#48CAE4;
+  text-decoration:none;
+  font-weight:bold;
+}
+
+.signup-text a:hover{
+  color:#023047;
+}
+
+@media(max-width:500px){
+  .login-card{
+    width:90%;
+    padding:30px 20px;
+  }
+}

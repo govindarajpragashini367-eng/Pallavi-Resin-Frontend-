@@ -1,0 +1,253 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  background:white;
+  overflow-x:hidden;
+  font-family:Arial, sans-serif;
+}
+
+/* NAVBAR */
+
+.navbar{
+  width:100%;
+  padding:20px 6%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:white;
+}
+
+.logo-container{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+}
+
+.logo-circle{
+  width:75px;
+  height:75px;
+  border-radius:50%;
+  overflow:hidden;
+  border:4px solid #48CAE4;
+}
+
+.logo-circle img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+
+.logo-container h2{
+  margin-top:8px;
+  font-size:28px;
+  font-family:'Pacifico', cursive;
+  color:#023047;
+  font-weight:normal;
+}
+
+.nav-links{
+  display:flex;
+  gap:30px;
+}
+
+.nav-links a{
+  text-decoration:none;
+  color:#023047;
+  font-weight:bold;
+  transition:0.3s;
+}
+
+.nav-links a:hover{
+  color:#48CAE4;
+}
+
+/* HERO */
+
+.keychain-hero{
+  width:100%;
+  padding:60px 8%;
+  text-align:center;
+  background:linear-gradient(to right,#ffffff,#e8f9ff);
+}
+
+.keychain-hero h1{
+  font-size:65px;
+  font-family:'Pacifico', cursive;
+  color:#023047;
+  font-weight:normal;
+  margin-bottom:15px;
+}
+
+.keychain-hero p{
+  font-size:18px;
+  color:#555;
+  line-height:1.8;
+}
+
+/* PRODUCTS */
+
+.keychain-products{
+  padding:70px 8%;
+}
+
+.keychain-grid{
+  display:grid;
+  grid-template-columns:repeat(2,320px);
+  justify-content:center;
+  gap:30px;
+}
+
+/* CARD */
+
+.keychain-card{
+  background:white;
+  border-radius:25px;
+  padding:15px;
+  width:320px;
+  border:3px solid #48CAE4;
+  box-shadow:
+  0 0 15px rgba(72,202,228,0.35),
+  0 10px 30px rgba(0,0,0,0.12);
+  transition:0.4s;
+  text-align:center;
+}
+
+.keychain-card:hover{
+  transform:translateY(-10px);
+
+  box-shadow:
+  0 0 25px rgba(72,202,228,0.6),
+  0 15px 40px rgba(0,0,0,0.18);
+}
+
+.keychain-card img{
+  width:100%;
+  height:220px;
+  object-fit:cover;
+  border-radius:22px;
+  margin-bottom:15px;
+}
+
+.keychain-card h3{
+  font-size:28px;
+  font-family:'Pacifico', cursive;
+  color:#023047;
+  font-weight:normal;
+  margin-bottom:10px;
+}
+
+.keychain-card p{
+  color:#555;
+  line-height:1.7;
+  margin-bottom:12px;
+  font-size:15px;
+}
+
+.keychain-card h4{
+  font-size:24px;
+  color:#48CAE4;
+  margin-bottom:15px;
+}
+
+/* BUTTONS */
+
+.button-group{
+  display:flex;
+  justify-content:center;
+  gap:10px;
+  margin-top:15px;
+}
+
+.cart-btn,
+.buy-btn{
+  padding:12px 18px;
+  border:none;
+  border-radius:30px;
+  color:white;
+  font-size:14px;
+  font-weight:bold;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.cart-btn{
+  background:#48CAE4;
+}
+
+.buy-btn{
+  background:#023047;
+}
+
+.cart-btn:hover{
+  transform:translateY(-3px);
+  box-shadow:0 0 15px rgba(72,202,228,0.5);
+}
+
+.buy-btn:hover{
+  transform:translateY(-3px);
+  box-shadow:0 0 15px rgba(2,48,71,0.4);
+}
+
+/* FOOTER */
+
+.footer{
+  padding:40px 8%;
+  text-align:center;
+  background:white;
+}
+
+.footer-logo{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  margin-bottom:15px;
+}
+
+.footer-logo-circle{
+  width:70px;
+  height:70px;
+  border-radius:50%;
+  overflow:hidden;
+  border:4px solid #48CAE4;
+}
+
+.footer-logo-circle img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+
+.footer-logo h2{
+  margin-top:8px;
+  font-size:28px;
+  font-family:'Pacifico', cursive;
+  color:#023047;
+  font-weight:normal;
+}
+
+.footer p{
+  color:#555;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+  .keychain-grid{
+    grid-template-columns:1fr;
+  }
+
+  .navbar{
+    flex-direction:column;
+    gap:20px;
+  }
+
+  .keychain-hero h1{
+    font-size:50px;
+  }
+
+}
